@@ -55,8 +55,16 @@ export default function VaultPage() {
   }
 
   return (
-    <main className="min-h-screen bg-black text-white flex flex-col items-center justify-center px-4">
-      
+    <main
+        className="
+        h-[calc(96vh-20rem)]
+        -mt-12
+        bg-black text-white
+        flex items-center justify-center
+        px-4 overflow-hidden
+        pb-18 /* push it up by reducing bottom padding */
+      "
+    >
       <form onSubmit={handleAccess} className="w-full max-w-sm space-y-4">
         <input
           type="password"
@@ -76,3 +84,5 @@ export default function VaultPage() {
     </main>
   );
 }
+
+    

@@ -43,16 +43,17 @@ export default function SignupPage() {
   };
 
   return (
-<main
-  className="
-    h-[calc(100vh-5rem)]   /* viewport minus layout pt-20 (5rem) */
-    -mt-20                 /* cancel the layout's pt-20 push-down */
-    bg-black text-white
-    grid place-items-center
-    px-4 overflow-hidden
-  "
->
-  <div className="w-full max-w-md bg-white text-black rounded-2xl shadow-lg p-6 md:p-8">
+    <main
+        className="
+        h-[calc(96vh-20rem)]
+        -mt-12
+        bg-black text-white
+        flex items-center justify-center
+        px-4 overflow-hidden
+        pb-18 /* push it up by reducing bottom padding */
+      "
+    >
+      <div className="relative -mt-10 w-full max-w-md bg-white text-black rounded-2xl shadow-lg p-6 md:p-8">
         <h1 className="text-3xl font-extrabold text-center mb-2">Create Account</h1>
         <p className="text-center text-gray-600 mb-6">Join Open Mnds.</p>
 

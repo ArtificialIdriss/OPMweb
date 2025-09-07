@@ -58,7 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {/* Admin Button */}
           {isAdmin && (
             <button
-              onClick={() => router.push('/admin/login')}
+              onClick={() => router.push('/admin')}
               className="fixed top-4 left-4 z-50 p-2 hover:text-yellow-300 transition-colors"
               aria-label="Admin access"
             >
@@ -92,7 +92,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   </div>
 
   <Link
-    href="/shop"
+    href="/store"
     className="mt-1 px-5 py-2 bg-white text-black font-bold rounded-lg hover:bg-gray-200 transition-colors"
   >
     Shop
